@@ -1,4 +1,4 @@
-// Pegar en el HTML. Cambia USUARIO/REPO una sola vez (igual que en Samsung).
+// Pegar en el HTML. Cambia USUARIO/REPO una sola vez (igual que en Samsung y POCO).
 const IMG_BASE = "https://cdn.jsdelivr.net/gh/USUARIO/REPO@main/";
 const IMG_IPHONE = {
  "11-pro-max": {
@@ -40,9 +40,9 @@ const IMG_IPHONE = {
     "baja_resolucion": false
    },
    {
-    "src": "img/iphone/12/12-3.webp",
-    "w": 980,
-    "h": 734,
+    "src": "img/iphone/12/12-3-v2.webp",
+    "w": 1000,
+    "h": 714,
     "baja_resolucion": false
    },
    {
@@ -248,10 +248,10 @@ const IMG_IPHONE = {
     "baja_resolucion": false
    },
    {
-    "src": "img/iphone/18-pro/18-pro-3.webp",
-    "w": 225,
-    "h": 225,
-    "baja_resolucion": true
+    "src": "img/iphone/18-pro/18-pro-3-v2.webp",
+    "w": 1000,
+    "h": 1000,
+    "baja_resolucion": false
    }
   ]
  },
