@@ -1,16 +1,9 @@
-Fotos OPPO optimizadas (WebP, max 800px). Ruta en el sitio: img/celulares/oppo/<modelo>-<n>.webp
-OPPO A6 Pro 5G  4.webp -> img/celulares/oppo/oppo-a6-pro-5g-4.webp
-OPPO A6 Pro 5G 1.webp -> img/celulares/oppo/oppo-a6-pro-5g-1.webp
-OPPO A6 Pro 5G 2.webp -> img/celulares/oppo/oppo-a6-pro-5g-2.webp
-OPPO A6 Pro 5G 3.webp -> img/celulares/oppo/oppo-a6-pro-5g-3.webp
-OPPO A6C 1.webp -> img/celulares/oppo/oppo-a6c-1.webp
-OPPO A6C 2.webp -> img/celulares/oppo/oppo-a6c-2.webp
-OPPO A6C 3.webp -> img/celulares/oppo/oppo-a6c-3.webp
-OPPO A6k 1.webp -> img/celulares/oppo/oppo-a6k-1.webp
-OPPO A6k 2.webp -> img/celulares/oppo/oppo-a6k-2.webp
-OPPO A6k 3.webp -> img/celulares/oppo/oppo-a6k-3.webp
-OPPO A6k 4.webp -> img/celulares/oppo/oppo-a6k-4.webp
-OPPO A6s 1.jpg -> img/celulares/oppo/oppo-a6s-1.webp
-OPPO A6s 2.webp -> img/celulares/oppo/oppo-a6s-2.webp
-OPPO A6s 3.webp -> img/celulares/oppo/oppo-a6s-3.webp
-OPPO A6s 4.jpg -> img/celulares/oppo/oppo-a6s-4.webp
+Fotos Vivo optimizadas (WebP, max 800px). Ruta: img/celulares/vivo/<modelo>-<n>.webp
+vivo Y11d 1.webp -> img/celulares/vivo/vivo-y11d-1.webp
+vivo Y11d 2.webp -> img/celulares/vivo/vivo-y11d-2.webp
+vivo Y11d 3.webp -> img/celulares/vivo/vivo-y11d-3.webp
+vivo Y11d 4.webp -> img/celulares/vivo/vivo-y11d-4.webp
+vivo Y38 5G 1.webp -> img/celulares/vivo/vivo-y38-5g-1.webp
+vivo Y38 5G 2.webp -> img/celulares/vivo/vivo-y38-5g-2.webp
+vivo Y38 5G 3.webp -> img/celulares/vivo/vivo-y38-5g-3.webp
+vivo Y38 5G 4.webp -> img/celulares/vivo/vivo-y38-5g-4.webp
